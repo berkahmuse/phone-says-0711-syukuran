@@ -1,9 +1,18 @@
 # Phone Says 0711 — Syukuran
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--rainaaprilia--the--funniest--thing--your--phone--would--say--19233aef-blue)](https://make.fun/competitions/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
+[![make.fun bounty](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef.svg)](https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
+[![make.fun rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/berkahmuse/phone-says-0711-syukuran/rank.svg)](https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
+[![make.fun reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/berkahmuse/phone-says-0711-syukuran/reward.svg)](https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
 
-- Competition: [u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef](https://make.fun/competitions/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
-- Rank / reward: pending
-- Repository: `berkahmuse/phone-says-0711-syukuran`
+Competition: https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef
 
-Run `python3 main.py` with `OUTPUT_DIR` set (defaults to `/output`); it writes a single-line `entry.txt`.
+## Idea
+
+A phone as a tired therapist and silent witness: it has seen every late-night
+scroll, deleted draft, and 3 a.m. search, and finally speaks up about it.
+
+## Run
+
+```bash
+python3 main.py
+```
